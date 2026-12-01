@@ -18,7 +18,6 @@ user_prompt_prefix = """
 Here are the contents of a website.
 Provide a short summary of this website.
 If it includes news or announcements, then summarize these too.
-
 """
 
 
